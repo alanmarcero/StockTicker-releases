@@ -3,13 +3,13 @@
     <channel>
         <title>Stonks</title>
         <item>
-            <title>1.3.15</title>
-            <pubDate>Tue, 15 Dec 2026 16:14:40 -0500</pubDate>
-            <sparkle:version>30</sparkle:version>
-            <sparkle:shortVersionString>1.3.15</sparkle:shortVersionString>
+            <title>1.3.16</title>
+            <pubDate>Mon, 21 Dec 2026 10:10:13 -0500</pubDate>
+            <sparkle:version>31</sparkle:version>
+            <sparkle:shortVersionString>1.3.16</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/alanmarcero/StockTicker-releases/releases/download/v1.3.15/Stonks-1.3.15.zip" length="2102764" type="application/octet-stream" sparkle:edSignature="7WJJlwKrNYzrpSm7JgHDHZnWvQcmpwRiA95wuwnRhA4Q+UMEVLPB4643F8pN9n39mDFJ1p0PiBCWZXCKpOGDAQ=="/>
+            <enclosure url="https://github.com/alanmarcero/StockTicker-releases/releases/download/v1.3.16/Stonks-1.3.16.zip" length="2103245" type="application/octet-stream" sparkle:edSignature="70uXI0xRzOZVxXZw9vEpZ/WRqlbiWln1f/j74AOrZB6nSq4bWbFfEG92UqYCRjYHmPAARIDcwhGILskld94uDw=="/>
         </item>
     </channel>
 </rss>
